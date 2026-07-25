@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/home/saijal/NetBeansProjects/DoctorAppointmentSystem/web/addDoctor.jsp</file>
+            <file>file:/home/saijal/NetBeansProjects/DoctorAppointmentSystem/src/java/com/hospital/servlet/AddDoctorServlet.java</file>
+            <file>file:/home/saijal/NetBeansProjects/DoctorAppointmentSystem/src/java/com/hospital/servlet/DBConnection.java</file>
+            <file>file:/home/saijal/NetBeansProjects/DoctorAppointmentSystem/web/viewDoctors.jsp</file>
+            <file>file:/home/saijal/NetBeansProjects/DoctorAppointmentSystem/src/java/com/hospital/servlet/DeleteDoctorServlet.java</file>
+            <file>file:/home/saijal/NetBeansProjects/DoctorAppointmentSystem/web/addPatient.jsp</file>
+            <file>file:/home/saijal/NetBeansProjects/DoctorAppointmentSystem/src/java/com/hospital/servlet/AddPatientServlet.java</file>
+            <file>file:/home/saijal/NetBeansProjects/DoctorAppointmentSystem/web/viewPatients.jsp</file>
+            <file>file:/home/saijal/NetBeansProjects/DoctorAppointmentSystem/src/java/com/hospital/servlet/DeletePatientServlet.java</file>
+            <file>file:/home/saijal/NetBeansProjects/DoctorAppointmentSystem/web/addAppointment.jsp</file>
+            <file>file:/home/saijal/NetBeansProjects/DoctorAppointmentSystem/src/java/com/hospital/servlet/AddAppointmentServlet.java</file>
+            <file>file:/home/saijal/NetBeansProjects/DoctorAppointmentSystem/web/viewAppointment.jsp</file>
+            <file>file:/home/saijal/NetBeansProjects/DoctorAppointmentSystem/src/java/com/hospital/servlet/DeleteAppointmentServlet.java</file>
+            <file>file:/home/saijal/NetBeansProjects/DoctorAppointmentSystem/web/dashboard.jsp</file>
+            <file>file:/home/saijal/NetBeansProjects/DoctorAppointmentSystem/web/login.jsp</file>
+            <file>file:/home/saijal/NetBeansProjects/DoctorAppointmentSystem/src/java/com/hospital/servlet/LoginServlet.java</file>
+            <file>file:/home/saijal/NetBeansProjects/DoctorAppointmentSystem/web/index.jsp</file>
+            <file>file:/home/saijal/NetBeansProjects/DoctorAppointmentSystem/web/style.css</file>
+            <file>file:/home/saijal/NetBeansProjects/DoctorAppointmentSystem/src/java/com/hospital/servlet/CancelAppointmentServlet.java</file>
+        </group>
+    </open-files>
+</project-private>
